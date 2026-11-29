@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,617 are live right now.** This list shows the newest 149 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,615 are live right now.** This list shows the newest 148 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,617, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,615, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -180,8 +180,7 @@ Internships from employers' own career pages. **2,617 are live right now.** This
 | **[Cell Signaling Technology](https://job-boards.greenhouse.io/cellsignalingtechnology79)** | **[Automation Internship](https://interviewchamp.ai/jobs/cellsignalingtechnology79-automation-internship-4731465006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | DANVERS, MA | On-site |  | Nov 22 |
 | **[Cell Signaling Technology](https://job-boards.greenhouse.io/cellsignalingtechnology79)** | **[Environmental &amp; Social Responsibility / Sustainability Internship](https://interviewchamp.ai/jobs/cellsignalingtechnology79-environmental-social-responsibility-sustainability-internship-4731463006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | DANVERS, MA | On-site |  | Nov 22 |
 | **[Cell Signaling Technology](https://job-boards.greenhouse.io/cellsignalingtechnology79)** | **[Business Development Internship](https://interviewchamp.ai/jobs/cellsignalingtechnology79-business-development-internship-4731461006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | DANVERS, MA | On-site |  | Nov 22 |
-| **[CannonDesign](http://www.cannondesign.com)** | **[Design Student Intern](https://interviewchamp.ai/jobs/cannondesign-design-student-intern-8957894002?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Chicago, IL | On-site |  | Nov 22 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-11-29 07:44 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-29 17:59 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
