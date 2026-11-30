@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,611 are live right now.** This list shows the newest 145 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,608 are live right now.** This list shows the newest 144 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,611, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,608, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,9 @@ Internships from employers' own career pages. **2,611 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[R.E. Mason](https://job-boards.greenhouse.io/remason)** | **[IT Student Intern Opportunity - Part Time](https://interviewchamp.ai/jobs/remason-it-student-intern-opportunity-part-time-4523845009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Charlotte, North Carolina, United States | On-site |  | Nov 30 |
+| **[Pediatrics Plus](https://job-boards.greenhouse.io/pediatricsplus)** | **[Special Projects - Admin Intern](https://interviewchamp.ai/jobs/pediatricsplus-special-projects-admin-intern-4731219006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Conway, Arkansas, United States | On-site |  | Nov 30 |
+| **[Heron Power](https://jobs.ashbyhq.com/heron-power)** | **[Intern, Supply Chain Management (Co-op)](https://interviewchamp.ai/jobs/heron-power-intern-supply-chain-management-co-op-e13ac866-4623-47e9-8a84-d809fa9a4044?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Scotts Valley, California, United States | On-site |  | Nov 30 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Strategic Operations Intern](https://interviewchamp.ai/jobs/clera-strategic-operations-intern-68407d70-da9e-40fb-8cef-aef1555a19fb?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York (Remote) | Remote |  | Nov 29 |
 | **[Rivet](https://jobs.ashbyhq.com/rivet)** | **[Intern, XR Team (Winter/Spring 2027)](https://interviewchamp.ai/jobs/rivet-intern-xr-team-winter-spring-2027-79f78265-b0ef-4945-89be-82adbeb6ccdf?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Bellevue, WA | On-site |  | Nov 29 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Operations Intern](https://interviewchamp.ai/jobs/clera-operations-intern-59c41b02-0ad1-4077-aa33-71bb33b38b84?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Salt Lake City (Remote) | Remote |  | Nov 28 |
@@ -173,11 +176,7 @@ Internships from employers' own career pages. **2,611 are live right now.** This
 | **[Playﬂy Sports](https://www.playfly.com)** | **[Activation Intern (Summer)](https://interviewchamp.ai/jobs/playsports-activation-intern-summer-4480359009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles, California, United States | On-site |  | Nov 23 |
 | **[Playﬂy Sports](https://www.playfly.com)** | **[Sports Consulting Intern](https://interviewchamp.ai/jobs/playsports-sports-consulting-intern-4476729009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Chicago, Illinois, United States | On-site |  | Nov 23 |
 | **[Playﬂy Sports](https://www.playfly.com)** | **[Sponsorship Sales Intern (Marquee)](https://interviewchamp.ai/jobs/playsports-sponsorship-sales-intern-marquee-4477905009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Berwyn, PA; Chicago, Illinois, United States | On-site |  | Nov 23 |
-| **[Regent](https://jobs.ashbyhq.com/REGENT)** | **[Supply Chain Intern](https://interviewchamp.ai/jobs/regent-supply-chain-intern-24eb1938-a13b-4933-ba71-9e03ef740ec1?utm_source=github&utm_medium=referral&utm_campaign=internships)** | North Kingstown, Rhode Island, USA | On-site |  | Nov 23 |
-| **[First Resonance](https://jobs.ashbyhq.com/first-resonance)** | **[Forward Deployed Engineering Intern (Summer 2027)](https://interviewchamp.ai/jobs/first-resonance-forward-deployed-engineering-intern-summer-2027-465193ff-26d7-41d1-8202-2b4ecb22ad0a?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles | On-site |  | Nov 23 |
-| **[First Resonance](https://jobs.ashbyhq.com/first-resonance)** | **[Software Engineering Intern, Platform (Summer 2027)](https://interviewchamp.ai/jobs/first-resonance-software-engineering-intern-platform-summer-2027-0c88b508-432d-442d-aa5f-486e08aaf5a7?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles | On-site |  | Nov 23 |
-| **[First Resonance](https://jobs.ashbyhq.com/first-resonance)** | **[Product Management Intern (Summer 2027)](https://interviewchamp.ai/jobs/first-resonance-product-management-intern-summer-2027-56d901c8-ad63-4206-b5cb-b5691585b741?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles | On-site |  | Nov 23 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-11-30 00:31 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-30 14:03 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
