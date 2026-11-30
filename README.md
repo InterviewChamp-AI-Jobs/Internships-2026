@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,615 are live right now.** This list shows the newest 148 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,611 are live right now.** This list shows the newest 145 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,615, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,611, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,11 +32,12 @@ Internships from employers' own career pages. **2,615 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Strategic Operations Intern](https://interviewchamp.ai/jobs/clera-strategic-operations-intern-68407d70-da9e-40fb-8cef-aef1555a19fb?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York (Remote) | Remote |  | Nov 29 |
+| **[Rivet](https://jobs.ashbyhq.com/rivet)** | **[Intern, XR Team (Winter/Spring 2027)](https://interviewchamp.ai/jobs/rivet-intern-xr-team-winter-spring-2027-79f78265-b0ef-4945-89be-82adbeb6ccdf?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Bellevue, WA | On-site |  | Nov 29 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Operations Intern](https://interviewchamp.ai/jobs/clera-operations-intern-59c41b02-0ad1-4077-aa33-71bb33b38b84?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Salt Lake City (Remote) | Remote |  | Nov 28 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Growth &amp; Marketing Intern / New-Grad](https://interviewchamp.ai/jobs/clera-growth-marketing-intern-new-grad-ba036b8b-143b-4d14-9340-574a7d21fe75?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Nov 28 |
 | **[LA Clippers](https://www.nba.com)** | **[2027 Business Operations Intern](https://interviewchamp.ai/jobs/laclippers-2027-business-operations-intern-4732385006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Inglewood, CA | On-site |  | Nov 27 |
 | **[LA Clippers](https://www.nba.com)** | **[2027 Business Operations Intern - Sustainability](https://interviewchamp.ai/jobs/laclippers-2027-business-operations-intern-sustainability-4732392006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Inglewood, CA | On-site |  | Nov 27 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Italian Sales Intern](https://interviewchamp.ai/jobs/clera-italian-sales-intern-977262c5-32f1-4140-96d0-c99af8bd7bf6?utm_source=github&utm_medium=referral&utm_campaign=internships)** | remote | Remote |  | Nov 27 |
 | **[ATOMS Careers page](https://job-boards.greenhouse.io/cssmerge)** | **[Software Engineering Intern - 2027 Summer Term](https://interviewchamp.ai/jobs/cssmerge-software-engineering-intern-2027-summer-term-8963704002?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco, CA | On-site |  | Nov 26 |
 | **[Vital Lyfe](https://jobs.ashbyhq.com/vital-lyfe)** | **[Marketing Intern - Summer 2027](https://interviewchamp.ai/jobs/vital-lyfe-marketing-intern-summer-2027-a3cb1fe6-d67b-4742-a7c1-a416eb021003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles - Greater Area | On-site |  | Nov 26 |
 | **[Vital Lyfe](https://jobs.ashbyhq.com/vital-lyfe)** | **[Supply Chain Engineer Internship - Summer 2027](https://interviewchamp.ai/jobs/vital-lyfe-supply-chain-engineer-internship-summer-2027-0a604bb1-8230-45fa-8f65-5101e5774a8c?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles - Greater Area | On-site |  | Nov 26 |
@@ -176,11 +177,7 @@ Internships from employers' own career pages. **2,615 are live right now.** This
 | **[First Resonance](https://jobs.ashbyhq.com/first-resonance)** | **[Forward Deployed Engineering Intern (Summer 2027)](https://interviewchamp.ai/jobs/first-resonance-forward-deployed-engineering-intern-summer-2027-465193ff-26d7-41d1-8202-2b4ecb22ad0a?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles | On-site |  | Nov 23 |
 | **[First Resonance](https://jobs.ashbyhq.com/first-resonance)** | **[Software Engineering Intern, Platform (Summer 2027)](https://interviewchamp.ai/jobs/first-resonance-software-engineering-intern-platform-summer-2027-0c88b508-432d-442d-aa5f-486e08aaf5a7?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles | On-site |  | Nov 23 |
 | **[First Resonance](https://jobs.ashbyhq.com/first-resonance)** | **[Product Management Intern (Summer 2027)](https://interviewchamp.ai/jobs/first-resonance-product-management-intern-summer-2027-56d901c8-ad63-4206-b5cb-b5691585b741?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles | On-site |  | Nov 23 |
-| **[House of Representatives](https://www.usajobs.gov)** | **[Legal Intern (Employment Civil Rights), Spring](https://interviewchamp.ai/jobs/house-of-representatives-usajobs-legal-intern-employment-civil-rights-spring-893903400?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Washington, District of Columbia | On-site | $36,834 | Nov 23 |
-| **[Cell Signaling Technology](https://job-boards.greenhouse.io/cellsignalingtechnology79)** | **[Automation Internship](https://interviewchamp.ai/jobs/cellsignalingtechnology79-automation-internship-4731465006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | DANVERS, MA | On-site |  | Nov 22 |
-| **[Cell Signaling Technology](https://job-boards.greenhouse.io/cellsignalingtechnology79)** | **[Environmental &amp; Social Responsibility / Sustainability Internship](https://interviewchamp.ai/jobs/cellsignalingtechnology79-environmental-social-responsibility-sustainability-internship-4731463006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | DANVERS, MA | On-site |  | Nov 22 |
-| **[Cell Signaling Technology](https://job-boards.greenhouse.io/cellsignalingtechnology79)** | **[Business Development Internship](https://interviewchamp.ai/jobs/cellsignalingtechnology79-business-development-internship-4731461006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | DANVERS, MA | On-site |  | Nov 22 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-11-29 17:59 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-30 00:31 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
