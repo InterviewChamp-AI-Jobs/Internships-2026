@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,521 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,517 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,521, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,517, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,7 @@ Internships from employers' own career pages. **2,521 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Seven Research](https://job-boards.greenhouse.io/sevenresearch)** | **[Machine Learning Engineer - Summer Intern](https://interviewchamp.ai/jobs/sevenresearch-machine-learning-engineer-summer-intern-5503416008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York | On-site | $200k–$300k | Dec 5 |
 | **[TerraPower LLC.](https://job-boards.greenhouse.io/terrapowerllc)** | **[Health Physicist Intern](https://interviewchamp.ai/jobs/terrapowerllc-health-physicist-intern-4535637009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Everett, WA | On-site |  | Dec 5 |
 | **[TerraPower LLC.](https://job-boards.greenhouse.io/terrapowerllc)** | **[Business Development and Strategy Intern](https://interviewchamp.ai/jobs/terrapowerllc-business-development-and-strategy-intern-4535635009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Bellevue, WA | On-site |  | Dec 5 |
 | **[TerraPower LLC.](https://job-boards.greenhouse.io/terrapowerllc)** | **[Operations Technical Data Intern](https://interviewchamp.ai/jobs/terrapowerllc-operations-technical-data-intern-4535630009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Everett, WA | On-site |  | Dec 5 |
@@ -181,8 +182,7 @@ Internships from employers' own career pages. **2,521 are live right now.** This
 | **[SharkNinja](https://sharkninja.com)** | **[Spring 2027\: HR Operations &amp; AI Intern](https://interviewchamp.ai/jobs/sharkninjaoperatingllc-spring-2027-hr-operations-ai-intern-4731594006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Needham, MA, United States | On-site |  | Dec 1 |
 | **[GoLinks](https://jobs.ashbyhq.com/golinks)** | **[Operations &amp; HR Intern](https://interviewchamp.ai/jobs/golinks-operations-hr-intern-cd362a01-a672-4e2d-86ea-fb9b52d390b1?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Jose, CA - HQ | On-site |  | Dec 1 |
 | **[Galaxy](https://job-boards.greenhouse.io/galaxydigitalservices)** | **[2027 Data Center Finance Intern - NYC](https://interviewchamp.ai/jobs/galaxydigitalservices-2027-data-center-finance-intern-nyc-6275578004?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York | On-site |  | Dec 1 |
-| **[Robinhood](https://robinhood.com)** | **[Financial Analyst Intern (Summer 2027)](https://interviewchamp.ai/jobs/robinhood-financial-analyst-intern-summer-2027-8430220?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, NY | On-site |  | Dec 1 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-05 08:07 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-05 18:14 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
