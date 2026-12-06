@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,523 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,525 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,523, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,525, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,8 +32,9 @@ Internships from employers' own career pages. **2,523 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Strategic Operations Intern](https://interviewchamp.ai/jobs/clera-strategic-operations-intern-98b46336-8ec9-44b6-95fb-32f6d12d44f8?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York (Remote) | Remote |  | Dec 6 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Operations Intern](https://interviewchamp.ai/jobs/clera-operations-intern-f9fb2262-cd04-41b6-8523-af13b0f50e50?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Salt Lake City (Remote) | Remote |  | Dec 6 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Product Engineer Intern, Mobile](https://interviewchamp.ai/jobs/clera-product-engineer-intern-mobile-ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States | On-site |  | Dec 5 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Sales Intern, Italian](https://interviewchamp.ai/jobs/clera-sales-intern-italian-0ce6aef7-25db-4bac-805b-9dea4c6d64cc?utm_source=github&utm_medium=referral&utm_campaign=internships)** | remote | Remote |  | Dec 5 |
 | **[Golden Hippo](https://www.golden-careers.com)** | **[Legal Intern, Contracts - Spring 2027](https://interviewchamp.ai/jobs/goldenhippo-legal-intern-contracts-spring-2027-4761087005?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Remote | Remote |  | Dec 5 |
 | **[Seven Research](https://job-boards.greenhouse.io/sevenresearch)** | **[Machine Learning Engineer - Summer Intern](https://interviewchamp.ai/jobs/sevenresearch-machine-learning-engineer-summer-intern-5503416008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York | On-site | $200k–$300k | Dec 5 |
 | **[TerraPower LLC.](https://job-boards.greenhouse.io/terrapowerllc)** | **[Health Physicist Intern](https://interviewchamp.ai/jobs/terrapowerllc-health-physicist-intern-4535637009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Everett, WA | On-site |  | Dec 5 |
@@ -141,7 +142,6 @@ Internships from employers' own career pages. **2,523 are live right now.** This
 | **[Olsson](https://job-boards.greenhouse.io/olsson)** | **[Student Internship - Environmental Sciences](https://interviewchamp.ai/jobs/olsson-student-internship-environmental-sciences-5499141008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Denver, CO | On-site |  | Dec 2 |
 | **[NuvoAir](https://jobs.lever.co/NuvoAir)** | **[Clinical Operations Intern](https://interviewchamp.ai/jobs/nuvoair-clinical-operations-intern-6f7d4083-cce8-461e-8ddf-4b42981f8a29?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States (Remote) | Remote |  | Dec 2 |
 | **[National Life Insurance Company](https://job-boards.greenhouse.io/nationallifeinsurancecompany)** | **[Law &amp; Compliance Intern – Summer 2027](https://interviewchamp.ai/jobs/nationallifeinsurancecompany-law-compliance-intern-summer-2027-4521767009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Addison, TX; Montpelier, VT | On-site |  | Dec 2 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[GTM Intern](https://interviewchamp.ai/jobs/clera-gtm-intern-0a4dba0e-a60a-4457-a5b0-6de2d75df207?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Dec 2 |
 | **[Sygaldry Technologies](https://jobs.ashbyhq.com/sygaldry-technologies)** | **[Quantum Hardware Summer 2027 Internship Program](https://interviewchamp.ai/jobs/sygaldry-technologies-quantum-hardware-summer-2027-internship-program-005a422d-62ec-401a-af19-3c84db2909b7?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Ann Arbor, Michigan, United States | On-site |  | Dec 2 |
 | **[Langan Engineering &amp; Environmental Services](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc)** | **[Intern/Co-op - GIS (Summer 2027)](https://interviewchamp.ai/jobs/langanengineeringandenvironmentalservicesllc-intern-co-op-gis-summer-2027-4519576009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Denver, Colorado, United States | On-site |  | Dec 2 |
 | **[Langan Engineering &amp; Environmental Services](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc)** | **[Intern/Co-op - GIS (Summer 2027)](https://interviewchamp.ai/jobs/langanengineeringandenvironmentalservicesllc-intern-co-op-gis-summer-2027-4519508009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Philadelphia, PA | On-site |  | Dec 2 |
@@ -185,4 +185,4 @@ Internships from employers' own career pages. **2,523 are live right now.** This
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-06 07:55 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-06 18:01 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
