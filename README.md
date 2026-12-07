@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,525 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,519 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,525, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,519, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,7 @@ Internships from employers' own career pages. **2,525 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Ivalua](https://boards.greenhouse.io/ivalua)** | **[Value Engineering Specialist (3-Month Internship)](https://interviewchamp.ai/jobs/ivalua-value-engineering-specialist-3-month-internship-8203651?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Redwood City, CA | On-site |  | Dec 7 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Strategic Operations Intern](https://interviewchamp.ai/jobs/clera-strategic-operations-intern-98b46336-8ec9-44b6-95fb-32f6d12d44f8?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York (Remote) | Remote |  | Dec 6 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Operations Intern](https://interviewchamp.ai/jobs/clera-operations-intern-f9fb2262-cd04-41b6-8523-af13b0f50e50?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Salt Lake City (Remote) | Remote |  | Dec 6 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Product Engineer Intern, Mobile](https://interviewchamp.ai/jobs/clera-product-engineer-intern-mobile-ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States | On-site |  | Dec 5 |
@@ -181,8 +182,7 @@ Internships from employers' own career pages. **2,525 are live right now.** This
 | **[Senra Systems](https://job-boards.greenhouse.io/senrasystems)** | **[Emerging Talent - Supply Chain Operations Intern 2027](https://interviewchamp.ai/jobs/senrasystems-emerging-talent-supply-chain-operations-intern-2027-5498008008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Cypress, California, United States | On-site |  | Dec 1 |
 | **[Juno](https://job-boards.greenhouse.io/juno)** | **[Pre-MBA Growth Intern (Remote)](https://interviewchamp.ai/jobs/juno-pre-mba-growth-intern-remote-4526873009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Remote, United States | Remote |  | Dec 1 |
 | **[SharkNinja](https://sharkninja.com)** | **[Spring 2027\: HR Operations &amp; AI Intern](https://interviewchamp.ai/jobs/sharkninjaoperatingllc-spring-2027-hr-operations-ai-intern-4731594006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Needham, MA, United States | On-site |  | Dec 1 |
-| **[GoLinks](https://jobs.ashbyhq.com/golinks)** | **[Operations &amp; HR Intern](https://interviewchamp.ai/jobs/golinks-operations-hr-intern-cd362a01-a672-4e2d-86ea-fb9b52d390b1?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Jose, CA - HQ | On-site |  | Dec 1 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-07 00:26 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-07 13:54 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
