@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,500 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,499 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,500, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,499, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -79,10 +79,10 @@ Internships from employers' own career pages. **2,500 are live right now.** This
 | **[Secretariat](https://job-boards.greenhouse.io/secretariatadvisorsllc)** | **[Intern, Engineering Sciences (Summer 2027)](https://interviewchamp.ai/jobs/secretariatadvisorsllc-intern-engineering-sciences-summer-2027-4546944009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Washington, District of Columbia, United States | On-site |  | Dec 11 |
 | **[KBRA](https://kbra.com)** | **[2027 Summer Intern - Financial Institutions (Maryland)](https://interviewchamp.ai/jobs/krollbondratingagency-2027-summer-intern-financial-institutions-maryland-8949044002?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Frederick, Maryland, United States | On-site |  | Dec 11 |
 | **[EquipmentShare](https://www.equipmentshare.com)** | **[Intern\: Vendor Management Administrator](https://interviewchamp.ai/jobs/equipmentsharecom-intern-vendor-management-administrator-8443848?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Columbia, MO (Headquarters) | On-site |  | Dec 11 |
-| **[Planet](https://job-boards.greenhouse.io/planetlabs)** | **[Intern, Software Engineer - Enterprise AI](https://interviewchamp.ai/jobs/planetlabs-intern-software-engineer-enterprise-ai-8448489?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco, CA | On-site |  | Dec 11 |
 | **[Think Academy US](https://job-boards.greenhouse.io/thinkacademyus)** | **[Recruiting Intern](https://interviewchamp.ai/jobs/thinkacademyus-recruiting-intern-8232233003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Remote | Remote |  | Dec 11 |
 | **[Lucid Motors](https://lucidmotors.com)** | **[Intern, ADAS Product Benchmarking &amp; Analytics, Summer 2027](https://interviewchamp.ai/jobs/lucidmotors-intern-adas-product-benchmarking-analytics-summer-2027-5290782007?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Newark, CA | On-site |  | Dec 11 |
 | **[Pheasants Forever](https://pheasantsforever.applytojob.com)** | **[Conservation Communications Intern](https://interviewchamp.ai/jobs/pheasantsforever-conservation-communications-intern-w7kpldtig1?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Mankato, Marshall, or Willmar, or St Paul, MN | On-site |  | Dec 11 |
+| **[Planet](https://job-boards.greenhouse.io/planetlabs)** | **[Intern, Financial Planning &amp; Analysis](https://interviewchamp.ai/jobs/planetlabs-intern-financial-planning-analysis-8460730?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco, CA | On-site |  | Dec 10 |
 | **[ElectrifiedThermalSolutions](https://jobs.lever.co/ElectrifiedThermalSolutions)** | **[R&amp;D Intern/Co-op](https://interviewchamp.ai/jobs/electrifiedthermalsolutions-r-d-intern-co-op-eb1d183c-a231-416a-a220-1411cf5e7a43?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Charlestown, MA | On-site |  | Dec 10 |
 | **[Tactile Medical](https://job-boards.greenhouse.io/tactilemedical)** | **[Integration Engineer Intern](https://interviewchamp.ai/jobs/tactilemedical-integration-engineer-intern-4547461009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Minneapolis, Minnesota | On-site |  | Dec 10 |
 | **[Lexington Medical, Inc.](https://job-boards.greenhouse.io/lexingtonmedical)** | **[Mechanical Engineering Co-Op](https://interviewchamp.ai/jobs/lexingtonmedical-mechanical-engineering-co-op-5508320008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Bedford, MA | On-site |  | Dec 10 |
@@ -185,4 +185,4 @@ Internships from employers' own career pages. **2,500 are live right now.** This
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-12 02:38 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-12 18:37 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
