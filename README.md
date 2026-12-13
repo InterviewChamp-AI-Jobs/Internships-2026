@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,499 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,493 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,499, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,493, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,9 @@ Internships from employers' own career pages. **2,499 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Terranova](https://jobs.ashbyhq.com/Terranova)** | **[Controls/Robotics Intern – Summer 2027](https://interviewchamp.ai/jobs/terranova-controls-robotics-intern-summer-2027-f4c1bbd8-da21-43a5-918f-bd25aa841656?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Berkeley | On-site |  | Dec 12 |
+| **[Terranova](https://jobs.ashbyhq.com/Terranova)** | **[Embedded Systems Intern – Summer 2027](https://interviewchamp.ai/jobs/terranova-embedded-systems-intern-summer-2027-8d28627e-0828-4acc-833d-cf53c4cce31f?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Berkeley | On-site |  | Dec 12 |
+| **[Terranova](https://jobs.ashbyhq.com/Terranova)** | **[Mechanical/Test Engineering Intern – Summer 2027](https://interviewchamp.ai/jobs/terranova-mechanical-test-engineering-intern-summer-2027-9839405f-c1f8-4a98-8801-0ec5bf603ccf?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Berkeley | On-site |  | Dec 12 |
 | **[Pinterest](https://pinterest.com)** | **[Product Manager Intern 2027 (USA)](https://interviewchamp.ai/jobs/pinterest-product-manager-intern-2027-usa-8443069?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco, CA, US | On-site | From $10k | Dec 12 |
 | **[Harbinger Motors Inc.](https://harbingermotors.com)** | **[Intern, Zonal Control Modules](https://interviewchamp.ai/jobs/harbingermotors-intern-zonal-control-modules-5277649007?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Garden Grove, CA | On-site |  | Dec 12 |
 | **[Robinhood](https://robinhood.com)** | **[Financial Reporting Intern (Summer 2027)](https://interviewchamp.ai/jobs/robinhood-financial-reporting-intern-summer-2027-8475675?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Menlo Park, CA | On-site |  | Dec 11 |
@@ -179,10 +182,7 @@ Internships from employers' own career pages. **2,499 are live right now.** This
 | **[BGE Inc. Campus Recruiting](https://job-boards.greenhouse.io/bgeinccampus)** | **[WEST PALM BEACH, Land/Site Development, Internship](https://interviewchamp.ai/jobs/bgeinccampus-west-palm-beach-land-site-development-internship-5505712008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | 4440 PGA Blvd, Ste 104, Palm Beach Gardens, Florida 33410 | On-site |  | Dec 8 |
 | **[Fussball Club Cincinnati LLC (“FC Cincinnati”)](https://job-boards.greenhouse.io/fccincinnati)** | **[Partnerships Game Day Activation Intern](https://interviewchamp.ai/jobs/fccincinnati-partnerships-game-day-activation-intern-8228469003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Cincinnati, OH | On-site |  | Dec 8 |
 | **[Burgess &amp; Niple](https://job-boards.greenhouse.io/burgessniple)** | **[Bridge Design Civil Engineer Co-Op](https://interviewchamp.ai/jobs/burgessniple-bridge-design-civil-engineer-co-op-4519479009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Indianapolis, IN | On-site |  | Dec 8 |
-| **[Morrison-Maierle](https://job-boards.greenhouse.io/morrisonmaierle)** | **[Fire Protection Design Internship](https://interviewchamp.ai/jobs/morrisonmaierle-fire-protection-design-internship-4541287009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Bend, OR | On-site |  | Dec 8 |
-| **[Mercury](https://job-boards.greenhouse.io/mercury)** | **[Software Engineering Intern - Summer 2027](https://interviewchamp.ai/jobs/mercury-software-engineering-intern-summer-2027-6284031004?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, NY or San Francisco, CA | On-site |  | Dec 8 |
-| **[Langan Engineering &amp; Environmental Services](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc)** | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://interviewchamp.ai/jobs/langanengineeringandenvironmentalservicesllc-intern-co-op-landscape-architecture-planning-summer-2027-4532289009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Arlington, VA | On-site |  | Dec 8 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-12 18:37 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-13 09:11 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
