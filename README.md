@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,367 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,368 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,367, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,368, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,7 @@ Internships from employers' own career pages. **2,367 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Exowatt](https://jobs.lever.co/exowatt)** | **[Physical Systems &amp; AI Spring Intern (Austin)](https://interviewchamp.ai/jobs/exowatt-physical-systems-ai-spring-intern-austin-dd76f84c-43c2-457b-b0ed-71ca14481d3e?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Austin, TX | On-site |  | Dec 19 |
 | **[Cloudflare](https://cloudflare.com)** | **[Intern Program Manager (12 month contract)](https://interviewchamp.ai/jobs/cloudflare-intern-program-manager-12-month-contract-8502397?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Austin, TX, United States | Hybrid |  | Dec 19 |
 | **[Southern Poverty Law Center](https://job-boards.greenhouse.io/southernpovertylawcenter)** | **[Intern, State Community Organizer, Georgia State Office (Summer 2027)](https://interviewchamp.ai/jobs/southernpovertylawcenter-intern-state-community-organizer-georgia-state-office-summer-2027-8994266002?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Atlanta, GA | On-site |  | Dec 19 |
 | **[Revolution Medicines](https://www.revmed.com)** | **[Intern, R&amp;D Information Operations, Research Informatics](https://interviewchamp.ai/jobs/revolutionmedicines-intern-r-d-information-operations-research-informatics-8238215003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Redwood City, California, United States | On-site | $67k–$81k | Dec 19 |
@@ -181,8 +182,7 @@ Internships from employers' own career pages. **2,367 are live right now.** This
 | **[POWERX](https://job-boards.greenhouse.io/powerx)** | **[Field Service Technician Intern](https://interviewchamp.ai/jobs/powerx-field-service-technician-intern-4555968009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Ashburn, VA | On-site |  | Dec 16 |
 | **[Home Market Foods](https://job-boards.greenhouse.io/homemarketfoods)** | **[R&amp;D Co-Op Food Technologist](https://interviewchamp.ai/jobs/homemarketfoods-r-d-co-op-food-technologist-5327705007?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Norwood, MA | On-site |  | Dec 16 |
 | **[HUD](https://jobs.ashbyhq.com/hud)** | **[Research Engineer Intern (Summer 2027)](https://interviewchamp.ai/jobs/hud-research-engineer-intern-summer-2027-5e86e5e2-6b0a-41fd-b186-631b267a9cb6?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco (Remote) | Remote |  | Dec 16 |
-| **[HUD](https://jobs.ashbyhq.com/hud)** | **[GTM Engineer Intern (Summer 2027)](https://interviewchamp.ai/jobs/hud-gtm-engineer-intern-summer-2027-85307abc-060e-4dd1-9b49-d5e018da2b70?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco (Remote) | Remote |  | Dec 16 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-19 09:28 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-19 17:12 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
