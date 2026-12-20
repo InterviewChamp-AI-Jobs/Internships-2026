@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,362 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,361 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,362, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,361, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,7 @@ Internships from employers' own career pages. **2,362 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Operations Intern](https://interviewchamp.ai/jobs/clera-operations-intern-ceaba429-a14d-40e4-ab77-ec766a4c783a?utm_source=github&utm_medium=referral&utm_campaign=internships)** | remote | Remote |  | Dec 20 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Product Engineer Intern, Mobile](https://interviewchamp.ai/jobs/clera-product-engineer-intern-mobile-75aac028-a5c2-4947-bf89-65da8818b96f?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States | On-site |  | Dec 19 |
 | **[Exowatt](https://jobs.lever.co/exowatt)** | **[Physical Systems &amp; AI Spring Intern (Austin)](https://interviewchamp.ai/jobs/exowatt-physical-systems-ai-spring-intern-austin-dd76f84c-43c2-457b-b0ed-71ca14481d3e?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Austin, TX | On-site |  | Dec 19 |
 | **[Cloudflare](https://cloudflare.com)** | **[Intern Program Manager (12 month contract)](https://interviewchamp.ai/jobs/cloudflare-intern-program-manager-12-month-contract-8502397?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Austin, TX, United States | Hybrid |  | Dec 19 |
@@ -171,7 +172,6 @@ Internships from employers' own career pages. **2,362 are live right now.** This
 | **[Olsson](https://job-boards.greenhouse.io/olsson)** | **[Quality Assurance/Commissioning Student Internship](https://interviewchamp.ai/jobs/olsson-quality-assurance-commissioning-student-internship-5512567008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Pampa, TX | On-site |  | Dec 16 |
 | **[Minitab](https://minitab.com)** | **[Social Media Intern](https://interviewchamp.ai/jobs/minitab-social-media-intern-8222264003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Chicago, Illinois, United States | On-site |  | Dec 16 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founder Associate Intern](https://interviewchamp.ai/jobs/clera-founder-associate-intern-10907156-2dec-4897-b016-747cd05a41e8?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Dec 16 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Growth &amp; Marketing Intern / New Grad](https://interviewchamp.ai/jobs/clera-growth-marketing-intern-new-grad-5bf4d6bd-713e-4324-9294-4dc91cafc866?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Dec 16 |
 | **[Winklevosscapital](https://jobs.ashbyhq.com/winklevosscapital)** | **[Content Production Intern](https://interviewchamp.ai/jobs/winklevosscapital-content-production-intern-fc79339f-9acb-4412-9cd2-b835da0260da?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York City (Remote) | Remote |  | Dec 16 |
 | **[AMOREPACIFIC US, INC](https://job-boards.greenhouse.io/amorepacificusinc)** | **[LANEIGE Social Media Marketing Intern](https://interviewchamp.ai/jobs/amorepacificusinc-laneige-social-media-marketing-intern-4556337009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York NY | On-site |  | Dec 16 |
 | **[Quantum Space](https://job-boards.greenhouse.io/quantumspacellc)** | **[Engineering Intern (Spring 2027)](https://interviewchamp.ai/jobs/quantumspacellc-engineering-intern-spring-2027-4551277009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Tulsa, OK | On-site |  | Dec 16 |
@@ -185,4 +185,4 @@ Internships from employers' own career pages. **2,362 are live right now.** This
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-20 12:41 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-20 19:25 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
