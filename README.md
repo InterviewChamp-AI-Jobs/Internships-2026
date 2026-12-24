@@ -32,6 +32,7 @@ Internships from employers' own career pages. **2,306 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[CLO Virtual Fashion](https://clovirtualfashion.com)** | **[R&amp;D, Summer Intern (2027) - US (On-Site)](https://interviewchamp.ai/jobs/clovirtualfashion-r-d-summer-intern-2027-us-on-site-e36ab33d-d2d3-4a97-aaca-d7f7441a35d4?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States | On-site |  | Dec 24 |
 | **[Relling](https://jobs.ashbyhq.com/Relling)** | **[Electrical Engineering Intern, Control Panels](https://interviewchamp.ai/jobs/relling-electrical-engineering-intern-control-panels-26fd080c-3b53-431b-8c53-63b79873a596?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Dec 23 |
 | **[SentinelOne](https://www.sentinelone.com)** | **[Legal Intern](https://interviewchamp.ai/jobs/sentinellabs-legal-intern-8236578003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States - Remote | Remote |  | Dec 23 |
 | **[SharkNinja](https://sharkninja.com)** | **[Summer 2027 Electrical Engineering Intern (May to August)](https://interviewchamp.ai/jobs/sharkninjaoperatingllc-summer-2027-electrical-engineering-intern-may-to-august-4723161006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Needham, MA, United States | On-site |  | Dec 23 |
@@ -181,8 +182,7 @@ Internships from employers' own career pages. **2,306 are live right now.** This
 | **[Pika](https://jobs.ashbyhq.com/pika)** | **[Growth Analytics Intern, Applied AI](https://interviewchamp.ai/jobs/pika-growth-analytics-intern-applied-ai-07a2b29b-2b3e-49ab-8faf-83a63b796153?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Palo Alto HQ | On-site |  | Dec 18 |
 | **[Internships at Echodyne](https://job-boards.greenhouse.io/echodyneinternships)** | **[Summer Intern System Integration and Test Engineer](https://interviewchamp.ai/jobs/echodyneinternships-summer-intern-system-integration-and-test-engineer-4736983006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Kirkland, WA | On-site |  | Dec 18 |
 | **[Roblox](https://roblox.com)** | **[\[2027\] Analytics Data Product Intern](https://interviewchamp.ai/jobs/roblox-2027-analytics-data-product-intern-8347779?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Mateo, CA, United States | On-site |  | Dec 18 |
-| **[Planet](https://job-boards.greenhouse.io/planetlabs)** | **[Intern, Electrical Engineer](https://interviewchamp.ai/jobs/planetlabs-intern-electrical-engineer-8458174?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco, CA | On-site |  | Dec 18 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-24 01:36 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-24 10:44 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
