@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,290 are live right now.** This list shows the newest 143 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,287 are live right now.** This list shows the newest 129 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,290, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,287, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -161,21 +161,7 @@ Internships from employers' own career pages. **2,290 are live right now.** This
 | **[Planet](https://job-boards.greenhouse.io/planetlabs)** | **[Intern, RF Engineer](https://interviewchamp.ai/jobs/planetlabs-intern-rf-engineer-8458221?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco, CA | On-site |  | Dec 18 |
 | **[Renaissance Learning North America](https://job-boards.greenhouse.io/renaissancelearning-nam)** | **[Government Affairs Intern](https://interviewchamp.ai/jobs/renaissancelearning-nam-government-affairs-intern-5508493008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Remote - US | Remote |  | Dec 18 |
 | **[Tandem PV](https://jobs.ashbyhq.com/tandempv)** | **[Internship](https://interviewchamp.ai/jobs/tandempv-internship-e879b17d-343b-4a32-a9ca-89edc057bc52?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Fremont, California, United States | On-site |  | Dec 18 |
-| **[Faropoint](https://job-boards.greenhouse.io/faropoint)** | **[Fund Finance Internship - Summer 2027](https://interviewchamp.ai/jobs/faropoint-fund-finance-internship-summer-2027-5327216007?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Hoboken, New Jersey | On-site |  | Dec 18 |
-| **[Kira](https://jobs.ashbyhq.com/kira)** | **[AI Research Engineering Intern (Summer '27)](https://interviewchamp.ai/jobs/kira-ai-research-engineering-intern-summer-27-d2bdaa5d-e8b1-4605-b23c-e34019611e5e?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York (Remote) | Remote |  | Dec 18 |
-| **[Tanium](https://job-boards.greenhouse.io/tanium)** | **[AI Data Scientist Intern - Summer 2027](https://interviewchamp.ai/jobs/tanium-ai-data-scientist-intern-summer-2027-8176472?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | Hybrid |  | Dec 18 |
-| **[Lucid Motors](https://lucidmotors.com)** | **[AME Intern - Vehicle ExT](https://interviewchamp.ai/jobs/lucidmotors-ame-intern-vehicle-ext-5290820007?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Phoenix, AZ | On-site |  | Dec 18 |
-| **[Lucid Motors](https://lucidmotors.com)** | **[AME Intern - Tech Developmnent](https://interviewchamp.ai/jobs/lucidmotors-ame-intern-tech-developmnent-5290815007?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Phoenix, AZ | On-site |  | Dec 18 |
-| **[Verkada](https://verkada.com)** | **[Product Design Mechanical Engineer (Summer Co-op)](https://interviewchamp.ai/jobs/verkada-product-design-mechanical-engineer-summer-co-op-5326620007?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Mateo, CA United States | On-site |  | Dec 18 |
-| **[Pacific Fusion](https://job-boards.greenhouse.io/pacificfusion)** | **[Summer 2027 Pulsed Power Engineering Internship](https://interviewchamp.ai/jobs/pacificfusion-summer-2027-pulsed-power-engineering-internship-4556920009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Lunas, NM | On-site |  | Dec 18 |
-| **[Unanet](https://job-boards.greenhouse.io/unanet)** | **[AI Data Strategy Intern](https://interviewchamp.ai/jobs/unanet-ai-data-strategy-intern-8234884003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Remote | Remote |  | Dec 18 |
-| **[Unanet](https://job-boards.greenhouse.io/unanet)** | **[AI Builder Intern](https://interviewchamp.ai/jobs/unanet-ai-builder-intern-8236374003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Remote | Remote |  | Dec 18 |
-| **[M Booth](https://job-boards.greenhouse.io/mbooth)** | **[Summer 2027 Intern, Strategic Partnerships](https://interviewchamp.ai/jobs/mbooth-summer-2027-intern-strategic-partnerships-8987775002?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, NY | On-site |  | Dec 18 |
-| **[M Booth](https://job-boards.greenhouse.io/mbooth)** | **[Summer 2027 Intern, FAM (Food, Fitness and More)](https://interviewchamp.ai/jobs/mbooth-summer-2027-intern-fam-food-fitness-and-more-8987768002?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, NY | On-site |  | Dec 18 |
-| **[M Booth](https://job-boards.greenhouse.io/mbooth)** | **[Summer 2027 Intern, Creative](https://interviewchamp.ai/jobs/mbooth-summer-2027-intern-creative-8987757002?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, NY | On-site |  | Dec 18 |
-| **[Braze](https://braze.com)** | **[Application Security Intern](https://interviewchamp.ai/jobs/braze-application-security-intern-8494675?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York City | On-site |  | Dec 18 |
-| **[GoFundMe](https://gofundme.com)** | **[Infrastructure Security Intern (2027)](https://interviewchamp.ai/jobs/gofundme-infrastructure-security-intern-2027-8380612?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco, CA | On-site |  | Dec 18 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-25 10:52 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-25 18:52 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
