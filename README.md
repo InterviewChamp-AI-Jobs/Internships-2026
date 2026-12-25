@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,291 are live right now.** This list shows the newest 146 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,290 are live right now.** This list shows the newest 143 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,291, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,290, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -175,10 +175,7 @@ Internships from employers' own career pages. **2,291 are live right now.** This
 | **[M Booth](https://job-boards.greenhouse.io/mbooth)** | **[Summer 2027 Intern, Creative](https://interviewchamp.ai/jobs/mbooth-summer-2027-intern-creative-8987757002?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, NY | On-site |  | Dec 18 |
 | **[Braze](https://braze.com)** | **[Application Security Intern](https://interviewchamp.ai/jobs/braze-application-security-intern-8494675?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York City | On-site |  | Dec 18 |
 | **[GoFundMe](https://gofundme.com)** | **[Infrastructure Security Intern (2027)](https://interviewchamp.ai/jobs/gofundme-infrastructure-security-intern-2027-8380612?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco, CA | On-site |  | Dec 18 |
-| **[Revolution Medicines](https://www.revmed.com)** | **[Intern, Clinical Operations, CORE](https://interviewchamp.ai/jobs/revolutionmedicines-intern-clinical-operations-core-8237477003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Redwood City, California, United States | On-site | $67k–$81k | Dec 18 |
-| **[Revolution Medicines](https://www.revmed.com)** | **[Intern, Clinical Operations](https://interviewchamp.ai/jobs/revolutionmedicines-intern-clinical-operations-8237475003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Redwood City, California, United States | On-site | $67k–$81k | Dec 18 |
-| **[Pika](https://jobs.ashbyhq.com/pika)** | **[Growth Analytics Intern, Applied AI](https://interviewchamp.ai/jobs/pika-growth-analytics-intern-applied-ai-07a2b29b-2b3e-49ab-8faf-83a63b796153?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Palo Alto HQ | On-site |  | Dec 18 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-25 01:28 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-25 10:52 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
