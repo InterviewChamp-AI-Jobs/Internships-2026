@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,286 are live right now.** This list shows the newest 105 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,289 are live right now.** This list shows the newest 104 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,286, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,289, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -136,8 +136,7 @@ Internships from employers' own career pages. **2,286 are live right now.** This
 | **[Hearst](https://job-boards.greenhouse.io/hearst)** | **[Local News Intern](https://interviewchamp.ai/jobs/hearst-local-news-intern-4559880009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Westbrook, ME, United States | On-site |  | Dec 21 |
 | **[SharkNinja](https://sharkninja.com)** | **[Summer 2027\: Product Development Intern, Ninja (May to August)](https://interviewchamp.ai/jobs/sharkninjaoperatingllc-summer-2027-product-development-intern-ninja-may-to-august-4731398006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Needham, MA, United States | On-site |  | Dec 21 |
 | **[Cortland](https://job-boards.greenhouse.io/cortland)** | **[Investments Intern - Atlanta, GA](https://interviewchamp.ai/jobs/cortland-investments-intern-atlanta-ga-4561732009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Atlanta, GA | On-site |  | Dec 21 |
-| **[Exowatt](https://jobs.lever.co/exowatt)** | **[Physical Systems &amp; AI Spring Intern (Austin)](https://interviewchamp.ai/jobs/exowatt-physical-systems-ai-spring-intern-austin-dd76f84c-43c2-457b-b0ed-71ca14481d3e?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Austin, TX | On-site |  | Dec 19 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-26 10:23 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-26 17:45 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
