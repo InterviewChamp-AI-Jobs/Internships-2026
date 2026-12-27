@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,284 are live right now.** This list shows the newest 107 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,258 are live right now.** This list shows the newest 107 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,284, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,258, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,7 @@ Internships from employers' own career pages. **2,284 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Product Engineer Intern, Mobile](https://interviewchamp.ai/jobs/clera-product-engineer-intern-mobile-07b5eb62-a8b8-418e-87a3-b18a9201b20a?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States | On-site |  | Dec 27 |
 | **[CLEAR - Corporate](https://clearme.com)** | **[Engineering Intern](https://interviewchamp.ai/jobs/clear-engineering-intern-8501848?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, NY, United States | On-site |  | Dec 27 |
 | **[CLEAR - Corporate](https://clearme.com)** | **[Product Intern, Travel](https://interviewchamp.ai/jobs/clear-product-intern-travel-8507148?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, New York, United States | On-site |  | Dec 27 |
 | **[CLEAR - Corporate](https://clearme.com)** | **[Product Intern, C1](https://interviewchamp.ai/jobs/clear-product-intern-c1-8507034?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, New York, United States | On-site |  | Dec 27 |
@@ -130,7 +131,6 @@ Internships from employers' own career pages. **2,284 are live right now.** This
 | **[SportsMed Physical Therapy](https://jobs.lever.co/spineandsportsmed)** | **[Internship \| Data &amp; Reporting Analyst (On-Site)](https://interviewchamp.ai/jobs/spineandsportsmed-internship-data-reporting-analyst-on-site-7f4d702f-2ac0-4a54-b376-7d7d5211fa8d?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Glen Rock, NJ | On-site |  | Dec 21 |
 | **[Motional](https://motional.com)** | **[2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)](https://interviewchamp.ai/jobs/motional-2027-research-engineering-intern-phd-infrastructure-data-mining-8240747003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | On-site |  | Dec 21 |
 | **[Centerfield](https://jobs.ashbyhq.com/centerfield)** | **[Software Engineer Intern (6-Month)](https://interviewchamp.ai/jobs/centerfield-software-engineer-intern-6-month-05e6e18c-e4d6-41a2-bd47-32fe984aa8fb?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles, California (Remote) | Remote |  | Dec 21 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Strategic Operations Intern](https://interviewchamp.ai/jobs/clera-strategic-operations-intern-c7034e21-ca7a-4df3-9c1c-7930849a8c1c?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Dec 21 |
 | **[Naked Farmer Careers](https://job-boards.greenhouse.io/nakedfarmer)** | **[Manager Intern](https://interviewchamp.ai/jobs/nakedfarmer-manager-intern-6298682004?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Tampa, FL | On-site |  | Dec 21 |
 | **[Motional](https://motional.com)** | **[2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System)](https://interviewchamp.ai/jobs/motional-2027-engineering-intern-ms-phd-infrastructure-onboard-operating-system-8240616003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | On-site |  | Dec 21 |
 | **[EquipmentShare](https://www.equipmentshare.com)** | **[Intern\: Warehouse Associate](https://interviewchamp.ai/jobs/equipmentsharecom-intern-warehouse-associate-8487853?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Columbia, MO (Headquarters) | On-site |  | Dec 21 |
@@ -145,4 +145,4 @@ Internships from employers' own career pages. **2,284 are live right now.** This
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-27 13:43 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-27 19:53 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
