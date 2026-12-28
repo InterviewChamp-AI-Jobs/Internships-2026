@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,258 are live right now.** This list shows the newest 107 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,246 are live right now.** This list shows the newest 106 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,258, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,246, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -80,7 +80,6 @@ Internships from employers' own career pages. **2,258 are live right now.** This
 | **[Primordiant](https://jobs.ashbyhq.com/primordiant)** | **[Intern, Robot Hardware](https://interviewchamp.ai/jobs/primordiant-intern-robot-hardware-3c8e2384-c723-4706-9b17-b990ba87402f?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Menlo Park | On-site |  | Dec 23 |
 | **[Astranis](https://astranis.com)** | **[Avionics Intern (Spring 2027)](https://interviewchamp.ai/jobs/astranis-avionics-intern-spring-2027-4706026006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Dec 22 |
 | **[Samsung Research America Internship](https://job-boards.greenhouse.io/samsungresearchamericainternship)** | **[2027 Summer Intern, SoC Modeling](https://interviewchamp.ai/jobs/samsungresearchamericainternship-2027-summer-intern-soc-modeling-8989888002?utm_source=github&utm_medium=referral&utm_campaign=internships)** | 665 Clyde Avenue, Mountain View, CA, USA | On-site |  | Dec 22 |
-| **[Stanleygroup](https://jobs.lever.co/stanleygroup)** | **[Student Intern 2027 - Construction Services](https://interviewchamp.ai/jobs/stanleygroup-student-intern-2027-construction-services-2c993a2d-cf32-45a2-acdd-c271f488846b?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Chicago, IL | On-site |  | Dec 22 |
 | **[Hadrian](https://jobs.ashbyhq.com/hadrian-automation)** | **[Strategy &amp; Operations Intern](https://interviewchamp.ai/jobs/hadrian-automation-strategy-operations-intern-5925a75f-1022-4ea0-8564-9a5ebbbe9210?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Los Angeles, CA | On-site |  | Dec 22 |
 | **[Margaux](https://job-boards.greenhouse.io/margaux)** | **[Product Development Intern](https://interviewchamp.ai/jobs/margaux-product-development-intern-5519013008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, New York | On-site |  | Dec 22 |
 | **[CYLNDR Studios](https://job-boards.greenhouse.io/cylndrstudios)** | **[CYLNDR Studios Internship - Jr. Content Creator](https://interviewchamp.ai/jobs/cylndrstudios-cylndr-studios-internship-jr-content-creator-8510183?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Durham, NC, New York, NY | On-site |  | Dec 22 |
@@ -145,4 +144,4 @@ Internships from employers' own career pages. **2,258 are live right now.** This
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-27 19:53 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-28 01:24 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
