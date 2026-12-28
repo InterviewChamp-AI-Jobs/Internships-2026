@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,246 are live right now.** This list shows the newest 106 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,244 are live right now.** This list shows the newest 107 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,246, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,244, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,7 @@ Internships from employers' own career pages. **2,246 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[super{set} Hive Community](https://job-boards.greenhouse.io/superset)** | **[Podcast Operations &amp; Audience Growth Intern](https://interviewchamp.ai/jobs/superset-podcast-operations-audience-growth-intern-5520363008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco, CA | On-site |  | Dec 28 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Product Engineer Intern, Mobile](https://interviewchamp.ai/jobs/clera-product-engineer-intern-mobile-07b5eb62-a8b8-418e-87a3-b18a9201b20a?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States | On-site |  | Dec 27 |
 | **[CLEAR - Corporate](https://clearme.com)** | **[Engineering Intern](https://interviewchamp.ai/jobs/clear-engineering-intern-8501848?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, NY, United States | On-site |  | Dec 27 |
 | **[CLEAR - Corporate](https://clearme.com)** | **[Product Intern, Travel](https://interviewchamp.ai/jobs/clear-product-intern-travel-8507148?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, New York, United States | On-site |  | Dec 27 |
@@ -144,4 +145,4 @@ Internships from employers' own career pages. **2,246 are live right now.** This
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-28 01:24 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-28 11:58 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
