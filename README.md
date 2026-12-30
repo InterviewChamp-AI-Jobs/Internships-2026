@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,211 are live right now.** This list shows the newest 80 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,207 are live right now.** This list shows the newest 77 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,211, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,207, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,8 @@ Internships from employers' own career pages. **2,211 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Cowboyspace](https://jobs.ashbyhq.com/cowboyspace)** | **[Legal Intern](https://interviewchamp.ai/jobs/cowboyspace-legal-intern-d2b9796b-4f5d-4ab3-80dc-25480f7dd8bd?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Carlos, California | On-site |  | Dec 30 |
+| **[Glydways](https://job-boards.greenhouse.io/glydways)** | **[Autonomy Software Engineering Intern](https://interviewchamp.ai/jobs/glydways-autonomy-software-engineering-intern-5340331007?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Remote | Remote |  | Dec 29 |
 | **[Cowboyspace](https://jobs.ashbyhq.com/cowboyspace)** | **[Supply Chain Intern](https://interviewchamp.ai/jobs/cowboyspace-supply-chain-intern-25fc1ea3-4811-4a81-9c31-57b2ed2652d3?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Kent, Washington | On-site |  | Dec 29 |
 | **[Vast](https://vast.com)** | **[Construction and Facilities Intern](https://interviewchamp.ai/jobs/vast-construction-and-facilities-intern-4725862006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Long Beach, California, United States | On-site |  | Dec 29 |
 | **[Fervo Energy](https://job-boards.greenhouse.io/fervoenergy)** | **[Construction Intern](https://interviewchamp.ai/jobs/fervoenergy-construction-intern-4435834009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Houston, TX | On-site |  | Dec 29 |
@@ -61,6 +63,7 @@ Internships from employers' own career pages. **2,211 are live right now.** This
 | **[Codal](http://codal.jobs)** | **[Full Stack Software Engineer Intern - Summer 2027 Internship](https://interviewchamp.ai/jobs/codalinc-full-stack-software-engineer-intern-summer-2027-internship-5520773008?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Chicago, IL | On-site |  | Dec 28 |
 | **[Rennscotmfg](https://jobs.ashbyhq.com/rennscotmfg)** | **[Subtractive Manufacturing Engineering Co-Op - Summer 2027](https://interviewchamp.ai/jobs/rennscotmfg-subtractive-manufacturing-engineering-co-op-summer-2027-0c0177de-1077-4567-93eb-ed1be70c0781?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Woburn, Massachusetts, United States | On-site |  | Dec 28 |
 | **[Comstock](https://job-boards.greenhouse.io/comstock)** | **[Commercial Real Estate Internship](https://interviewchamp.ai/jobs/comstock-commercial-real-estate-internship-4570638009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Reston VA | On-site |  | Dec 28 |
+| **[Diamond Foundry](https://diamondfoundry.com)** | **[Summer R&amp;D Intern](https://interviewchamp.ai/jobs/diamondfoundry-summer-r-d-intern-f8007144-e63d-4bea-8936-85af8a1697ff?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Bay Area, California | On-site |  | Dec 28 |
 | **[Comstock](https://job-boards.greenhouse.io/comstock)** | **[Asset Management Internship (Real Estate)](https://interviewchamp.ai/jobs/comstock-asset-management-internship-real-estate-4570598009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Reston VA | On-site |  | Dec 28 |
 | **[Comstock](https://job-boards.greenhouse.io/comstock)** | **[Residential Property Management Internship](https://interviewchamp.ai/jobs/comstock-residential-property-management-internship-4570566009?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Rockville MD, Reston VA or Ashburn VA | On-site |  | Dec 28 |
 | **[EquipmentShare](https://www.equipmentshare.com)** | **[Intern\: Warehouse Associate](https://interviewchamp.ai/jobs/equipmentsharecom-intern-warehouse-associate-8498682?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Columbia, MO (Headquarters) | On-site |  | Dec 28 |
@@ -109,13 +112,7 @@ Internships from employers' own career pages. **2,211 are live right now.** This
 | **[Detroit Lions](https://job-boards.greenhouse.io/detroitlions)** | **[Summer Video Intern](https://interviewchamp.ai/jobs/detroitlions-summer-video-intern-4765085005?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Allen Park, MI 48101 | On-site |  | Dec 23 |
 | **[Dataiku](https://dataiku.com)** | **[Finance Intern, Tax, Treasury and Accounts Payable](https://interviewchamp.ai/jobs/dataiku-finance-intern-tax-treasury-and-accounts-payable-6304228004?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States, New York | On-site |  | Dec 23 |
 | **[AppLovin](https://applovin.com)** | **[Creator Operations Intern](https://interviewchamp.ai/jobs/applovin-creator-operations-intern-4738367006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco, CA | On-site |  | Dec 23 |
-| **[Nowadays](https://jobs.ashbyhq.com/nowadays)** | **[Winter Marketing &amp; Growth Co-op](https://interviewchamp.ai/jobs/nowadays-winter-marketing-growth-co-op-68aa59ac-4182-44fe-bdb3-69399ede9590?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Dec 23 |
-| **[Nowadays](https://jobs.ashbyhq.com/nowadays)** | **[Winter Product Engineer Co-op](https://interviewchamp.ai/jobs/nowadays-winter-product-engineer-co-op-598950fa-5bda-404b-909e-6d00db383e6a?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Dec 23 |
-| **[Primordiant](https://jobs.ashbyhq.com/primordiant)** | **[Intern, Robot Software](https://interviewchamp.ai/jobs/primordiant-intern-robot-software-947178f1-64d1-461c-a494-92557c7e3538?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Menlo Park | On-site |  | Dec 23 |
-| **[Heron Power](https://jobs.ashbyhq.com/heron-power)** | **[Intern, Electronics Design Engineer (Fall 2027, Spring/Summer 2028)](https://interviewchamp.ai/jobs/heron-power-intern-electronics-design-engineer-fall-2027-spring-summer-2028-2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Scotts Valley, California, United States | On-site |  | Dec 23 |
-| **[Primordiant](https://jobs.ashbyhq.com/primordiant)** | **[Intern, Robot Hardware](https://interviewchamp.ai/jobs/primordiant-intern-robot-hardware-3c8e2384-c723-4706-9b17-b990ba87402f?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Menlo Park | On-site |  | Dec 23 |
-| **[Astranis](https://astranis.com)** | **[Avionics Intern (Spring 2027)](https://interviewchamp.ai/jobs/astranis-avionics-intern-spring-2027-4706026006?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Dec 22 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-29 23:48 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-30 06:54 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
