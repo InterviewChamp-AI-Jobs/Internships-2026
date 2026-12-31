@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,202 are live right now.** This list shows the newest 62 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,205 are live right now.** This list shows the newest 64 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,202, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,205, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,9 @@ Internships from employers' own career pages. **2,202 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Rocket Lab Corporation](https://job-boards.greenhouse.io/rocketlab)** | **[Spacecraft Operations Intern Summer 2027](https://interviewchamp.ai/jobs/rocketlab-spacecraft-operations-intern-summer-2027-8246867003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Long Beach, CA | On-site |  | Dec 31 |
+| **[Noda AI](https://jobs.ashbyhq.com/noda-ai)** | **[2027 Summer Internship - NODA AI](https://interviewchamp.ai/jobs/noda-ai-2027-summer-internship-noda-ai-22ec91cc-ce2a-4967-ab55-46ccbb712be1?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Austin (Remote) | Remote |  | Dec 31 |
+| **[Nuro](https://nuro.ai)** | **[2027 Summer Intern, Embedded Software Engineer](https://interviewchamp.ai/jobs/nuro-2027-summer-intern-embedded-software-engineer-8470421?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Mountain View, California (HQ) | On-site | From $11.5k | Dec 31 |
 | **[Dalio Family Office](https://job-boards.greenhouse.io/marinomanagementllc)** | **[Tax Operations Intern - Summer 2027](https://interviewchamp.ai/jobs/marinomanagementllc-tax-operations-intern-summer-2027-6308069004?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Westport, CT | On-site |  | Dec 30 |
 | **[Dalio Family Office](https://job-boards.greenhouse.io/marinomanagementllc)** | **[Operations &amp; Projects Summer Intern](https://interviewchamp.ai/jobs/marinomanagementllc-operations-projects-summer-intern-6307405004?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Westport, CT | On-site |  | Dec 30 |
 | **[Dalio Family Office](https://job-boards.greenhouse.io/marinomanagementllc)** | **[Philanthropies Programs and Operations Intern - Summer 2027](https://interviewchamp.ai/jobs/marinomanagementllc-philanthropies-programs-and-operations-intern-summer-2027-6307423004?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Westport, CT | On-site |  | Dec 30 |
@@ -96,8 +99,7 @@ Internships from employers' own career pages. **2,202 are live right now.** This
 | **[CLEAR - Corporate](https://clearme.com)** | **[Product Intern, Travel](https://interviewchamp.ai/jobs/clear-product-intern-travel-8507148?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, New York, United States | On-site |  | Dec 27 |
 | **[CLEAR - Corporate](https://clearme.com)** | **[Product Intern, C1](https://interviewchamp.ai/jobs/clear-product-intern-c1-8507034?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, New York, United States | On-site |  | Dec 27 |
 | **[Astera Labs Early Career - North America 2027](https://job-boards.greenhouse.io/asteraearlycareer2027)** | **[Product Applications Engineer Intern (Custom Silicon)](https://interviewchamp.ai/jobs/asteraearlycareer2027-product-applications-engineer-intern-custom-silicon-4766655005?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Jose, CA | On-site |  | Dec 25 |
-| **[CLO Virtual Fashion](https://clovirtualfashion.com)** | **[R&amp;D, Summer Intern (2027) - US (On-Site)](https://interviewchamp.ai/jobs/clovirtualfashion-r-d-summer-intern-2027-us-on-site-e36ab33d-d2d3-4a97-aaca-d7f7441a35d4?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States | On-site |  | Dec 24 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-30 23:50 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-31 06:56 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
