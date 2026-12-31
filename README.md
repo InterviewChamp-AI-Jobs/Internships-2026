@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,205 are live right now.** This list shows the newest 64 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,196 are live right now.** This list shows the newest 67 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,205, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,196, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,9 @@ Internships from employers' own career pages. **2,205 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Samsung Research America Internship](https://job-boards.greenhouse.io/samsungresearchamericainternship)** | **[2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence](https://interviewchamp.ai/jobs/samsungresearchamericainternship-2027-summer-intern-information-theoretic-foundations-of-on-device-intelligence-8993715002?utm_source=github&utm_medium=referral&utm_campaign=internships)** | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | On-site |  | Dec 31 |
+| **[Townsquare Media](https://careers.townsquaremedia.com)** | **[Part-Time Radio &amp; Digital Media Internship – NYS Broadcaster](https://interviewchamp.ai/jobs/townsquaremedia-part-time-radio-digital-media-internship-nys-broadcaster-8523126?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Albany, NY | On-site |  | Dec 31 |
+| **[Townsquare Media](https://careers.townsquaremedia.com)** | **[Sales Internship, Townsquare Media Group – Boise](https://interviewchamp.ai/jobs/townsquaremedia-sales-internship-townsquare-media-group-boise-8523113?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Boise, ID | On-site |  | Dec 31 |
 | **[Rocket Lab Corporation](https://job-boards.greenhouse.io/rocketlab)** | **[Spacecraft Operations Intern Summer 2027](https://interviewchamp.ai/jobs/rocketlab-spacecraft-operations-intern-summer-2027-8246867003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Long Beach, CA | On-site |  | Dec 31 |
 | **[Noda AI](https://jobs.ashbyhq.com/noda-ai)** | **[2027 Summer Internship - NODA AI](https://interviewchamp.ai/jobs/noda-ai-2027-summer-internship-noda-ai-22ec91cc-ce2a-4967-ab55-46ccbb712be1?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Austin (Remote) | Remote |  | Dec 31 |
 | **[Nuro](https://nuro.ai)** | **[2027 Summer Intern, Embedded Software Engineer](https://interviewchamp.ai/jobs/nuro-2027-summer-intern-embedded-software-engineer-8470421?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Mountain View, California (HQ) | On-site | From $11.5k | Dec 31 |
@@ -102,4 +105,4 @@ Internships from employers' own career pages. **2,205 are live right now.** This
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2026-12-31 06:56 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-31 17:23 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
