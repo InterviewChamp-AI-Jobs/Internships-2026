@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,138 are live right now.** This list shows the newest 71 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,140 are live right now.** This list shows the newest 70 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,138, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,140, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -105,8 +105,7 @@ Internships from employers' own career pages. **2,138 are live right now.** This
 | **[CLEAR - Corporate](https://clearme.com)** | **[Engineering Intern](https://interviewchamp.ai/jobs/clear-engineering-intern-8501848?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, NY, United States | On-site |  | Dec 27 |
 | **[CLEAR - Corporate](https://clearme.com)** | **[Product Intern, Travel](https://interviewchamp.ai/jobs/clear-product-intern-travel-8507148?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, New York, United States | On-site |  | Dec 27 |
 | **[CLEAR - Corporate](https://clearme.com)** | **[Product Intern, C1](https://interviewchamp.ai/jobs/clear-product-intern-c1-8507034?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York, New York, United States | On-site |  | Dec 27 |
-| **[Astera Labs Early Career - North America 2027](https://job-boards.greenhouse.io/asteraearlycareer2027)** | **[Product Applications Engineer Intern (Custom Silicon)](https://interviewchamp.ai/jobs/asteraearlycareer2027-product-applications-engineer-intern-custom-silicon-4766655005?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Jose, CA | On-site |  | Dec 25 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2027-01-01 17:37 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2027-01-01 23:54 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
