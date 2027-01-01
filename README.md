@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,159 are live right now.** This list shows the newest 71 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,138 are live right now.** This list shows the newest 71 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,159, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,138, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,7 @@ Internships from employers' own career pages. **2,159 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Growth &amp; Marketing Intern / New Graduate](https://interviewchamp.ai/jobs/clera-growth-marketing-intern-new-graduate-220318b0-3382-4e64-a38c-7e830ebd6290?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Jan 1 |
 | **[Elite Dental Partners](https://job-boards.greenhouse.io/elitedentalpartnersllc)** | **[Business Development Intern](https://interviewchamp.ai/jobs/elitedentalpartnersllc-business-development-intern-5342022007?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Chicago, Illinois, United States | On-site |  | Dec 31 |
 | **[Prometheus Real Estate Group](https://job-boards.greenhouse.io/prometheusrealestategroup)** | **[Prometheus Summer Internship - Promethean Services (HR) and Learning &amp; Development](https://interviewchamp.ai/jobs/prometheusrealestategroup-prometheus-summer-internship-promethean-services-hr-and-learning-development-8247867003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Mateo, California, United States | On-site |  | Dec 31 |
 | **[Architect of the Capitol](https://www.usajobs.gov)** | **[Office Clerk (Student Intern)](https://interviewchamp.ai/jobs/architect-of-the-capitol-usajobs-office-clerk-student-intern-898443600?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Washington, District of Columbia | On-site |  | Dec 31 |
@@ -45,7 +46,6 @@ Internships from employers' own career pages. **2,159 are live right now.** This
 | **[Rocket Lab Corporation](https://job-boards.greenhouse.io/rocketlab)** | **[Spacecraft Operations Intern Summer 2027](https://interviewchamp.ai/jobs/rocketlab-spacecraft-operations-intern-summer-2027-8246867003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Long Beach, CA | On-site |  | Dec 31 |
 | **[Noda AI](https://jobs.ashbyhq.com/noda-ai)** | **[2027 Summer Internship - NODA AI](https://interviewchamp.ai/jobs/noda-ai-2027-summer-internship-noda-ai-22ec91cc-ce2a-4967-ab55-46ccbb712be1?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Austin (Remote) | Remote |  | Dec 31 |
 | **[Nuro](https://nuro.ai)** | **[2027 Summer Intern, Embedded Software Engineer](https://interviewchamp.ai/jobs/nuro-2027-summer-intern-embedded-software-engineer-8470421?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Mountain View, California (HQ) | On-site | From $11.5k | Dec 31 |
-| **[Capital One](https://capitalone.wd12.myworkdayjobs.com)** | **[Investment Banking Summer Internship Analyst - TripleTree - Summer 2028](https://interviewchamp.ai/jobs/capitalone-wd12-myworkdayjobs-com-capitalone-capital-one-investment-banking-summer-internship-analyst-tripletree-summer-2028-r1006810?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Bloomington, MN; New York, NY | On-site |  | Dec 31 |
 | **[Dalio Family Office](https://job-boards.greenhouse.io/marinomanagementllc)** | **[Tax Operations Intern - Summer 2027](https://interviewchamp.ai/jobs/marinomanagementllc-tax-operations-intern-summer-2027-6308069004?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Westport, CT | On-site |  | Dec 30 |
 | **[Dalio Family Office](https://job-boards.greenhouse.io/marinomanagementllc)** | **[Operations &amp; Projects Summer Intern](https://interviewchamp.ai/jobs/marinomanagementllc-operations-projects-summer-intern-6307405004?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Westport, CT | On-site |  | Dec 30 |
 | **[Dalio Family Office](https://job-boards.greenhouse.io/marinomanagementllc)** | **[Philanthropies Programs and Operations Intern - Summer 2027](https://interviewchamp.ai/jobs/marinomanagementllc-philanthropies-programs-and-operations-intern-summer-2027-6307423004?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Westport, CT | On-site |  | Dec 30 |
@@ -109,4 +109,4 @@ Internships from employers' own career pages. **2,159 are live right now.** This
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2027-01-01 07:20 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2027-01-01 17:37 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
