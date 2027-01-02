@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=internships"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Internships from employers' own career pages. **2,140 are live right now.** This list shows the newest 70 posted in the last 7 days and refreshes every few hours.
+Internships from employers' own career pages. **2,143 are live right now.** This list shows the newest 72 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 2,140, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
+👉 **See all 2,143, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=internships)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,8 @@ Internships from employers' own career pages. **2,140 are live right now.** This
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Doji](https://jobs.ashbyhq.com/doji)** | **[Intern](https://interviewchamp.ai/jobs/doji-intern-47917873-a6c5-420f-9798-7268858d90b9?utm_source=github&utm_medium=referral&utm_campaign=internships)** | New York City | On-site |  | Jan 2 |
+| **[CLO Virtual Fashion](https://clovirtualfashion.com)** | **[R&amp;D, Summer Intern (2027) - Madrid (On-Site)](https://interviewchamp.ai/jobs/clovirtualfashion-r-d-summer-intern-2027-madrid-on-site-1e8133b5-68e8-422e-b9b2-696d29f24731?utm_source=github&utm_medium=referral&utm_campaign=internships)** | United States | On-site |  | Jan 1 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Growth &amp; Marketing Intern / New Graduate](https://interviewchamp.ai/jobs/clera-growth-marketing-intern-new-graduate-220318b0-3382-4e64-a38c-7e830ebd6290?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Francisco | On-site |  | Jan 1 |
 | **[Elite Dental Partners](https://job-boards.greenhouse.io/elitedentalpartnersllc)** | **[Business Development Intern](https://interviewchamp.ai/jobs/elitedentalpartnersllc-business-development-intern-5342022007?utm_source=github&utm_medium=referral&utm_campaign=internships)** | Chicago, Illinois, United States | On-site |  | Dec 31 |
 | **[Prometheus Real Estate Group](https://job-boards.greenhouse.io/prometheusrealestategroup)** | **[Prometheus Summer Internship - Promethean Services (HR) and Learning &amp; Development](https://interviewchamp.ai/jobs/prometheusrealestategroup-prometheus-summer-internship-promethean-services-hr-and-learning-development-8247867003?utm_source=github&utm_medium=referral&utm_campaign=internships)** | San Mateo, California, United States | On-site |  | Dec 31 |
@@ -108,4 +110,4 @@ Internships from employers' own career pages. **2,140 are live right now.** This
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026)
 
-Updated 2027-01-01 23:54 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2027-01-02 06:51 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
